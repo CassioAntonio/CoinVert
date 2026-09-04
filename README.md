@@ -87,20 +87,5 @@ Durante o desenvolvimento do Coinvert, foram aplicados conceitos importantes com
 
 ---
 
-## 👨‍💻 Autor
-
-**Cássio Antônio**  
-💼 Desenvolvedor Full Stack
-
----
-
-## 📌 Status do Projeto
-
-🟢 Em desenvolvimento contínuo
-
----
-
-## 💡 Inspiração
-
 Este projeto foi desenvolvido como parte de um trabalho acadêmico (TCC), com foco em aplicar conceitos reais de desenvolvimento web moderno.
 
